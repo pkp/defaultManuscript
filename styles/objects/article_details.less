@@ -164,6 +164,21 @@
 			}
 		}
 
+		// Show the JATS XML link as a full-width button, like the galley links
+		.item.jats {
+			background: transparent;
+			box-shadow: none;
+
+			.jats_link {
+				display: block;
+				padding: 0;
+			}
+
+			a {
+				display: block;
+			}
+		}
+
 		.galleys_links {
 			display: block;
 
@@ -207,6 +222,12 @@
 			> .value {
 				padding: 0;
 			}
+		}
+
+		// The comments box holds a link from a Vue component, with no
+		// .value wrapper.
+		.item.comments .PkpScrollToComments {
+			padding: @double;
 		}
 
 		@media(min-width: @screen-tablet) {

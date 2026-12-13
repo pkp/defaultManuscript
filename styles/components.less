@@ -46,6 +46,49 @@
 	}
 }
 
+// Buttons in core's Vue components, such as the comment form's submit button
+.PkpButton {
+	&:extend(.cmp_manuscript_button all);
+	line-height: @triple;
+	box-shadow: none;
+
+	&:hover,
+	&:focus {
+		box-shadow: none;
+	}
+
+	&:disabled,
+	&:disabled:hover {
+		background: @bg-shade;
+		color: @text-light;
+	}
+}
+
+// Comment version headers, styled like the article sidebar's box headers
+.PkpComments__version .PkpAccordionHeader__trigger {
+	padding: 0.5em @double;
+	background: @bg-shade;
+	border: none;
+	border-radius: @radius;
+
+	&:hover,
+	&:focus {
+		background: darken(@bg-shade, 5%);
+	}
+}
+
+.PkpComments__versionHeaderLabel {
+	font-family: @font-heading;
+	font-size: @font-sml;
+	font-weight: @normal;
+	text-transform: uppercase;
+	color: @text-light;
+}
+
+.PkpComments__version .PkpAccordionHeader__indicator {
+	color: @text-light;
+}
+
 // Breadcrumb navigation
 .cmp_breadcrumbs {
 	padding: @triple 0;
